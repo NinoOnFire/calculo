@@ -1,0 +1,149 @@
+================================================================================
+  REPORTE DE ANÁLISIS MATEMÁTICO - OPTIMIZACIÓN DE UTILIDADES
+  Mediante Aplicación de Cálculo Diferencial (Derivadas)
+================================================================================
+
+  Empresa: InnovaCorp
+  Período analizado: 2021 - 2025
+  Total de meses: 60
+  Fecha del reporte: 25/06/2026 23:36
+
+────────────────────────────────────────────────────────────────────────────────
+  RESUMEN EJECUTIVO
+────────────────────────────────────────────────────────────────────────────────
+
+  Este informe presenta el análisis de optimización de utilidades de InnovaCorp,
+  aplicando Cálculo Diferencial para determinar el nivel óptimo de producción
+  y ventas que maximiza la rentabilidad de la empresa.
+
+  METODOLOGÍA:
+  1. Se modelaron las funciones de Ingreso I(x) y Costo C(x) mediante regresión
+     polinómica de grado 3.
+  2. Se definió la función de Utilidad: U(x) = I(x) - C(x)
+  3. Se calculó la primera derivada U'(x) y se igualó a cero para encontrar
+     los puntos críticos (máximos y mínimos).
+  4. Se aplicó la prueba de la segunda derivada para confirmar que el punto
+     crítico corresponde a un máximo local.
+
+────────────────────────────────────────────────────────────────────────────────
+  RESUMEN FINANCIERO DE LA EMPRESA
+────────────────────────────────────────────────────────────────────────────────
+
+  Ingreso Total:      $        $479.3M
+  Costo Total:        $        $442.8M
+  Utilidad Total:     $         $36.6M
+  Margen de Utilidad:           7.63%
+
+────────────────────────────────────────────────────────────────────────────────
+  ANÁLISIS DE DERIVADAS POR PRODUCTO
+────────────────────────────────────────────────────────────────────────────────
+
+  ▶ PRODUCTO A
+    ────────────────────────────────────────────────────────────
+    Funciones modeladas (regresión polinómica grado 3):
+      I(x) = Ingreso en función de unidades vendidas
+      C(x) = Costo total en función de unidades vendidas
+      U(x) = I(x) - C(x) = Función de Utilidad
+
+    Aplicación de derivadas:
+      U'(x) = 0 → Puntos críticos encontrados
+
+    ★ PUNTO ÓPTIMO DE UTILIDAD MÁXIMA:
+      Unidades a producir/vender: 1413 unidades
+      Utilidad máxima proyectada: $$649K
+      Ingreso en este punto:      $$3.9M
+      Costo en este punto:        $$3.3M
+      Margen de utilidad óptimo:  16.6%
+
+    Métricas operativas actuales (promedio mensual):
+      Unidades vendidas:  895 uds/mes
+      Ingreso mensual:    $$2.4M
+      Utilidad mensual:   $$93K
+      Precio promedio:    $$3K
+      Margen actual:      3.81%
+      ROI:                3.96%
+
+  ▶ PRODUCTO B
+    ────────────────────────────────────────────────────────────
+    Funciones modeladas (regresión polinómica grado 3):
+      I(x) = Ingreso en función de unidades vendidas
+      C(x) = Costo total en función de unidades vendidas
+      U(x) = I(x) - C(x) = Función de Utilidad
+
+    Aplicación de derivadas:
+      U'(x) = 0 → Puntos críticos encontrados
+
+    ★ PUNTO ÓPTIMO DE UTILIDAD MÁXIMA:
+      Unidades a producir/vender: 1053 unidades
+      Utilidad máxima proyectada: $$1.6M
+      Ingreso en este punto:      $$5.9M
+      Costo en este punto:        $$4.4M
+      Margen de utilidad óptimo:  26.4%
+
+    Métricas operativas actuales (promedio mensual):
+      Unidades vendidas:  566 uds/mes
+      Ingreso mensual:    $$2.8M
+      Utilidad mensual:   $$333K
+      Precio promedio:    $$5K
+      Margen actual:      11.82%
+      ROI:                13.4%
+
+  ▶ PRODUCTO C
+    ────────────────────────────────────────────────────────────
+    Funciones modeladas (regresión polinómica grado 3):
+      I(x) = Ingreso en función de unidades vendidas
+      C(x) = Costo total en función de unidades vendidas
+      U(x) = I(x) - C(x) = Función de Utilidad
+
+    Aplicación de derivadas:
+      U'(x) = 0 → Puntos críticos encontrados
+
+    ★ PUNTO ÓPTIMO DE UTILIDAD MÁXIMA:
+      Unidades a producir/vender: 3439 unidades
+      Utilidad máxima proyectada: $$5.3M
+      Ingreso en este punto:      $$9.3M
+      Costo en este punto:        $$4.0M
+      Margen de utilidad óptimo:  57.2%
+
+    Métricas operativas actuales (promedio mensual):
+      Unidades vendidas:  1,373 uds/mes
+      Ingreso mensual:    $$2.7M
+      Utilidad mensual:   $$183K
+      Precio promedio:    $$2K
+      Margen actual:      6.74%
+      ROI:                7.23%
+
+────────────────────────────────────────────────────────────────────────────────
+  RECOMENDACIONES ESTRATÉGICAS
+────────────────────────────────────────────────────────────────────────────────
+
+  1. PRODUCTO MÁS RENTABLE: Producto C
+     Se recomienda priorizar la producción de Producto C,
+     alcanzando una utilidad máxima de $$5.3M
+     con 3439 unidades.
+
+  2. OPTIMIZACIÓN DE PRODUCCIÓN:
+     Ajustar los niveles de producción según los puntos óptimos calculados
+     para cada producto, maximizando la utilidad marginal.
+
+  3. ANÁLISIS ESTACIONAL:
+     Los datos muestran variaciones estacionales significativas.
+     Se recomienda aumentar la producción en los meses de alta demanda
+     (octubre-diciembre) y reducir en meses de baja (enero-marzo).
+
+  4. CONTROL DE COSTOS:
+     Monitorear la relación entre costos fijos y variables para mantener
+     la rentabilidad en el nivel óptimo calculado.
+
+────────────────────────────────────────────────────────────────────────────────
+  ARCHIVOS GENERADOS
+────────────────────────────────────────────────────────────────────────────────
+
+  • Datos de entrada: InnovaCorp_Datos_Ficticios.csv
+  • Gráficos: carpeta graficos/
+  • Este reporte: reportes/reporte_analisis.txt
+
+================================================================================
+  Generado por el sistema de análisis de InnovaCorp
+  Cálculo Diferencial - Proyección de Utilidades Mediante Derivadas
+================================================================================
